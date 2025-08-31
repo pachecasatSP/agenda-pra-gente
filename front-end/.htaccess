@@ -1,0 +1,11 @@
+# Habilita o motor de reescrita
+RewriteEngine On
+
+# Verifica se o arquivo solicitado não é um diretório
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Verifica se o arquivo solicitado com extensão .html existe
+RewriteCond %{REQUEST_FILENAME}.html -f
+
+# Reescreve a URL para usar o arquivo com extensão .html
+RewriteRule ^(.*)$ $1.html [L]

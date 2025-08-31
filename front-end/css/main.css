@@ -1,0 +1,45 @@
+.bg-image {
+	background-image: url('/images/fundo-03.png');
+	background-size: cover;
+	background-position: center;
+}
+
+.login {
+	min-height: 100vh;
+}
+
+.nav-bar-light .nav-bar-nav .nav-link {
+	color: #33CC99;
+}
+
+.bg-default {
+	background-color: #FFB89A !important;
+}
+
+.bg-fade {
+	background-color: #33CC99 !important;
+	font-weight: bold;
+	font-size: small;
+	color: #fff !important;
+}
+
+
+.bg-fade.active {
+	background-color: #FFB89A !important;
+	font-weight: bold;
+	color: #fff !important;
+	font-size: small;
+}
+
+.btn-facebook {
+	background-color: #1877f2;
+	border: 0;
+	border-radius: 4px;
+	color: #fff;
+	cursor: pointer;
+	font-family: Helvetica, Arial, sans-serif;
+	font-size: 16px;
+	font-weight: normal;
+	height: 60px;
+	padding: 0 24px;
+}
